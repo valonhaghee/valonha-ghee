@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Valonha Ghee</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fffaf2;
+color:#222;
+}
+
+/* HEADER */
+
+header{
+width:100%;
+padding:18px 8%;
+background:#8b0000;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:fixed;
+top:0;
+z-index:1000;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.logo{
+font-size:32px;
+font-weight:700;
+color:#fff;
+letter-spacing:2px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:28px;
+font-size:17px;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ffd700;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url('https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1400&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+max-width:800px;
+color:white;
+animation:fade 2s ease;
+}
+
+.hero-content h1{
+font-size:65px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:22px;
+line-height:1.8;
+margin-bottom:35px;
+}
+
+.btn{
+padding:15px 40px;
+background:#ffd700;
+color:black;
+font-size:18px;
+font-weight:bold;
+border-radius:50px;
+text-decoration:none;
+transition:0.3s;
+display:inline-block;
+}
+
+.btn:hover{
+transform:scale(1.08);
+background:white;
+}
+
+/* SECTION */
+
+.section{
+padding:100px 8%;
+text-align:center;
+}
+
+.section h2{
+font-size:45px;
+margin-bottom:20px;
+color:#8b0000;
+}
+
+.section p{
+font-size:19px;
+margin-bottom:50px;
+}
+
+/* PRODUCTS */
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 6px 20px rgba(0,0,0,0.1);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:260px;
+object-fit:cover;
+}
+
+.card-content{
+padding:25px;
+}
+
+.card-content h3{
+font-size:28px;
+margin-bottom:12px;
+color:#8b0000;
+}
+
+.card-content p{
+font-size:16px;
+line-height:1.7;
+}
+
+/* ABOUT */
+
+.about{
+background:#fff0cf;
+padding:100px 10%;
+text-align:center;
+}
+
+.about h2{
+font-size:45px;
+margin-bottom:20px;
+color:#8b0000;
+}
+
+.about p{
+font-size:20px;
+line-height:1.9;
+max-width:950px;
+margin:auto;
+}
+
+/* CONTACT */
+
+.contact{
+padding:90px 8%;
+text-align:center;
+}
+
+.contact h2{
+font-size:45px;
+margin-bottom:25px;
+color:#8b0000;
+}
+
+.contact p{
+font-size:20px;
+margin:12px 0;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:28px;
+font-size:16px;
+}
+
+/* ANIMATION */
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:42px;
+}
+
+.hero-content p{
+font-size:18px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+VALONHA GHEE
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>Pure Bilona Desi Ghee</h1>
+
+<p>
+Traditional village taste with purity, freshness and healthy Indian methods.
+Directly from our dairy farm to your home.
+</p>
+
+<a href="https://wa.me/910000000000" class="btn">
+Order Now
+</a>
+
+</div>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="section" id="products">
+
+<h2>Our Premium Products</h2>
+
+<p>
+Healthy organic dairy products with traditional Indian taste.
+</p>
+
+<div class="products">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=1000&q=80">
+
+<div class="card-content">
+
+<h3>Bilona Ghee</h3>
+
+<p>
+Made using traditional bilona process from pure cow milk.
+</p>
+
+</div>
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=1000&q=80">
+
+<div class="card-content">
+
+<h3>Fresh Butter</h3>
+
+<p>
+Natural village style makkhan with rich traditional flavor.
+</p>
+
+</div>
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1603048588665-791ca8aea617?auto=format&fit=crop&w=1000&q=80">
+
+<div class="card-content">
+
+<h3>Organic Milk</h3>
+
+<p>
+Fresh and hygienic farm milk with full purity guarantee.
+</p>
+
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<h2>Why Choose Valonha Ghee?</h2>
+
+<p>
+Valonha Ghee brings authentic Indian village dairy tradition to modern homes.
+We believe in purity, natural ingredients and healthy living.
+Every product is crafted with care and traditional methods.
+</p>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p>Instagram : @valonhaghee</p>
+
+<p>WhatsApp : +91 00000 00000</p>
+
+<p>Email : info@valonhaghee.com</p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+© 2026 VALONHA GHEE | All Rights Reserved
+
+</footer>
+
+</body>
+  </html>
